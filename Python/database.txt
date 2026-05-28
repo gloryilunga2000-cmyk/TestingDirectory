@@ -1,0 +1,20 @@
+B001, Python Basics, John Smith, Programming, 12
+B002, The Silent Echo, Sarah Jenkins, Fiction, 5
+B003, Cosmic Horizon, Dr. Alan Vance, Astronomy, 3
+B004, Master the Grill, Chef Marcus Lee, Cooking, 8
+B005, Beneath the Waves, Elena Rostova, Mystery, 14
+B006, Data Structures 101, Liam Chen, Programming, 7
+B007, Shadows of Tomorrow, David Wright, Sci-Fi, 9
+B008, The Mindful Path, Maya Lin, Self-Help, 22
+B009, Ancient Empires, Prof. Robert Fox, History, 4
+B010, Financial Freedom, Sophia Martinez, Finance, 11
+B011, Whispers in the Woods, Clara Dupont, Thriller, 6
+B012, Introduction to AI, Dr. James Wu, Technology, 15
+B013, The Art of Watercolor, Emily Brooks, Art, 2
+B014, Lost in Paris, Chloe Bennett, Romance, 18
+B015, Organic Gardening, Tom Green, Hobby, 10
+B016, Quantum Mechanics Vol 1, Richard Feynman Basics, Physics, 5
+B017, The Last Kingdom, George R. Martin Copy, Fantasy, 13
+B018, Business Strategy 2.0, Barbara Corcoran, Business, 7
+B019, Coding for Kids, Amara Okafor, Education, 20
+B020, Cryptography Essentials, Simon Singh, Cybersecurity, 3['asdas', 'asdasd', 'asdasd', 'asdasd', 'asdasd']['sadasdasd', 'asdasdasd', 'asdasda', 'asdasdasdx', 'asdasd']['asdasda', 'asdasd', 'asdasd', 'asdasd', 'asdasda']
